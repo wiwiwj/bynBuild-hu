@@ -1,0 +1,25 @@
+{
+  "name": "ai-reverse-engineering",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "android-sync": "pnpm build && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.2.0",
+    "@capacitor/core": "8.2.0",
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "^0.468.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.2.0"
+  }
+}

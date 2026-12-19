@@ -1,0 +1,8 @@
+{
+  "appId": "com.aireverse.lab",
+  "appName": "AI Reverse Engineering",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
